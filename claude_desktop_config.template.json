@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "secure-mcp-demo": {
+      "command": "REPLACE_WITH_YOUR_PROJECT_PATH\\mcp-server-env\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "src.mcp_server.server"
+      ],
+      "cwd": "REPLACE_WITH_YOUR_PROJECT_PATH",
+      "env": {
+        "PYTHONPATH": "REPLACE_WITH_YOUR_PROJECT_PATH\\src"
+      }
+    }
+  }
+}

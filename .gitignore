@@ -1,0 +1,48 @@
+# Virtual Environment
+mcp-server-env/
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# MCP Server specific
+src/mcp_server/safe_files/*.txt
+src/mcp_server/safe_files/*.json
+src/mcp_server/safe_files/*.md
+!src/mcp_server/safe_files/.gitkeep
+
+# Local config files (contains personal paths)
+config/
+*.env
+.env.local
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+#claude code config
+.claude
